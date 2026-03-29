@@ -1,0 +1,27 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# AI/ML Large Files & Data
+*.bin
+*.onnx
+*.gguf
+*.pth
+*.ckpt
+*.h5
+*.pdf
+*.zip
+*.tar.gz
+
+# VS Code & Local IDEs
+.vscode/
+.idea/
+*.swp
+*.log
+.python-version
+
+# Package Manager Locks
+uv.lock
